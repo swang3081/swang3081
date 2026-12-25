@@ -1,8 +1,4 @@
-## Sinan Wang
-
-I'm a CS PhD student at Georgia Tech. I study physical simulation (fluids and cloth).
-
-[Research homepage](https://sinanw.com/)
+I'm Sinan Wang, a CS PhD student at Georgia Tech. I study physical simulation (fluids and cloth). [Personal website](https://sinanw.com/)
 
 ### Fluid simulation
 
