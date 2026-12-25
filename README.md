@@ -2,7 +2,7 @@
 
 I'm a CS PhD student at Georgia Tech. I study how to simulate fluids and cloth, and how to learn 3D representations from images.
 
-[Research homepage](https://sinanw.com/) · [Simulation gallery](https://sinanw.com/#gallery)
+[Research homepage](https://sinanw.com/) · [Photography](https://sinanw.com/#gallery)
 
 ### Fluid simulation
 
