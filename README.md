@@ -1,8 +1,8 @@
 ## Sinan Wang
 
-I'm a CS PhD student at Georgia Tech. I study how to simulate fluids and cloth, and how to learn 3D representations from images.
+I'm a CS PhD student at Georgia Tech. I study physical simulation (fluids and cloth).
 
-[Research homepage](https://sinanw.com/) · [Photography](https://sinanw.com/#gallery)
+[Research homepage](https://sinanw.com/)
 
 ### Fluid simulation
 
@@ -20,7 +20,7 @@ I'm a CS PhD student at Georgia Tech. I study how to simulate fluids and cloth, 
 - **[SENC](https://github.com/zycliao/senc-codes)** ![SENC stars](https://img.shields.io/github/stars/zycliao/senc-codes?style=flat&label=★&color=526d82) · ECCV 2024  
   SENC models cloth self-collisions as a garment moves with the body. [Project page](https://zycliao.com/senc/)
 
-### Machine learning & 3D graphics
+### 3DGS & Generative AI
 
 - **[LoCoSplat](https://github.com/swang3081/LoCoSplat)** ![LoCoSplat stars](https://img.shields.io/github/stars/swang3081/LoCoSplat?style=flat&label=★&color=526d82) · ICLR 2027  
   LoCoSplat predicts 3D Gaussians from images in real time with minimal 3D reasoning. [Project page](https://sinanw.com/locosplat/)
