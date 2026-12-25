@@ -16,7 +16,7 @@ I'm a CS PhD student at Georgia Tech. I study physical simulation (fluids and cl
 ### Cloth simulation
 
 - **[EPIC](https://github.com/swang3081/EPIC)** ![EPIC stars](https://img.shields.io/github/stars/swang3081/EPIC?style=flat&label=★&color=526d82) · [Preprint](https://arxiv.org/abs/2612.16189)  
-  EPIC prevents self-intersections early in neural cloth simulation.
+  EPIC prevents self-intersections early in neural cloth simulation. [Project page](https://swang3081.github.io/EPIC/)
 - **[SENC](https://github.com/zycliao/senc-codes)** ![SENC stars](https://img.shields.io/github/stars/zycliao/senc-codes?style=flat&label=★&color=526d82) · ECCV 2024  
   SENC models cloth self-collisions as a garment moves with the body. [Project page](https://zycliao.com/senc/)
 
